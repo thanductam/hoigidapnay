@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <!-- Logo kênh: mặt nhân vật "Hỏi" với chỏm tóc dấu ? trên nền xanh đậm -->
+  <circle cx="400" cy="400" r="400" fill="#14213D"/>
+  <circle cx="400" cy="400" r="372" fill="none" stroke="#FFC62B" stroke-width="14" opacity=".35"/>
+  <g transform="translate(20 125) scale(1.9)">
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M158 62 C155 14 248 8 246 58 C244 92 200 86 200 112" stroke="#0B1428" stroke-width="28"/>
+      <path d="M158 62 C155 14 248 8 246 58 C244 92 200 86 200 112" stroke="#FFC62B" stroke-width="16"/>
+    </g>
+    <circle cx="200" cy="200" r="88" fill="#fff"/>
+    <circle cx="150" cy="230" r="15" fill="#FF8A80" opacity=".6"/>
+    <circle cx="250" cy="230" r="15" fill="#FF8A80" opacity=".6"/>
+    <g stroke="#14213D" stroke-linecap="round" fill="none" stroke-width="9">
+      <path d="M158 196 Q172 178 186 196"/>
+      <path d="M214 196 Q228 178 242 196"/>
+    </g>
+    <path d="M164 228 Q200 276 236 228 Z" fill="#14213D" stroke="#14213D" stroke-width="6" stroke-linejoin="round"/>
+    <path d="M184 250 Q200 262 216 250 Q208 242 200 244 Q192 242 184 250 Z" fill="#FF6B5E"/>
+  </g>
+</svg>

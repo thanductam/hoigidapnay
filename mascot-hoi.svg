@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 520" width="400" height="520">
+  <!-- Nhân vật "Hỏi" – tư thế THẮC MẮC (tay chống cằm) -->
+  <g stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- chỏm tóc hình dấu ? -->
+    <path d="M158 62 C155 14 248 8 246 58 C244 92 200 86 200 112" stroke="#14213D" stroke-width="26"/>
+    <path d="M158 62 C155 14 248 8 246 58 C244 92 200 86 200 112" stroke="#FFC62B" stroke-width="14"/>
+    <!-- thân -->
+    <path d="M200 288 L200 420 M200 420 L160 505 M200 420 L240 505" stroke="#14213D" stroke-width="11"/>
+    <path d="M200 325 L250 385" stroke="#14213D" stroke-width="11"/>
+  </g>
+  <circle cx="200" cy="200" r="88" fill="#fff" stroke="#14213D" stroke-width="10"/>
+  <circle cx="150" cy="232" r="14" fill="#FF8A80" opacity=".55"/>
+  <circle cx="250" cy="232" r="14" fill="#FF8A80" opacity=".55"/>
+  <g stroke="#14213D" stroke-linecap="round" fill="none" stroke-width="8">
+    <path d="M152 160 L186 164"/>
+    <path d="M214 152 Q232 138 250 150"/>
+    <path d="M182 244 Q191 236 200 244 Q209 252 218 244"/>
+    <!-- tay chống cằm -->
+    <path d="M200 325 L138 352 L176 294" stroke-width="11" stroke-linejoin="round"/>
+  </g>
+  <ellipse cx="172" cy="195" rx="9" ry="12" fill="#14213D"/>
+  <ellipse cx="228" cy="192" rx="9" ry="12" fill="#14213D"/>
+  <circle cx="175" cy="190" r="3" fill="#fff"/>
+  <circle cx="231" cy="187" r="3" fill="#fff"/>
+  <!-- dấu ? bay -->
+  <g transform="translate(292 40) scale(.42)" stroke-linecap="round" fill="none">
+    <path d="M158 62 C155 14 248 8 246 58 C244 92 200 86 200 130" stroke="#14213D" stroke-width="30"/>
+    <path d="M158 62 C155 14 248 8 246 58 C244 92 200 86 200 130" stroke="#FFC62B" stroke-width="16"/>
+    <circle cx="200" cy="185" r="20" fill="#FFC62B" stroke="#14213D" stroke-width="8"/>
+  </g>
+</svg>
